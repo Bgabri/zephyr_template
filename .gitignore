@@ -1,0 +1,15 @@
+.envrc
+.direnv
+.vscode
+.venv
+
+bin
+dist
+build
+
+__pycache__
+_build
+/zephyr
+/modules
+
+node_modules
