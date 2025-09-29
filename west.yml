@@ -12,12 +12,13 @@ manifest:
   projects:
     - name: zephyr
       remote: zephyrproject-rtos
-      revision: v4.2.0
+      revision: main
       import:
         # By using name-allowlist we can clone only the modules that are
         # strictly needed by the application.
         name-allowlist:
-          - cmsis
+          - cmsis_6
           - hal_espressif
+          - hal_rpi_pico
           - segger
           - mbedtls

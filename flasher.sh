@@ -3,9 +3,10 @@ set -e
 
 app_dir=app
 
-board=esp32s3_devkitm/esp32s3/procpu
+board=rpi_pico
 
-build_args="-b ${board} ${app_dir} -- -DOVERLAY_CONFIG=debug.conf"
+# build_args="-b ${board} ${app_dir} -- -DOVERLAY_CONFIG=debug.conf;rtt.conf"
+build_args="-b ${board} ${app_dir} -- -DOVERLAY_CONFIG=debug.conf;rtt.conf"
 
 if [[ " $@ " =~ " -p " ]]; then
         west build --pristine ${build_args}
@@ -16,5 +17,5 @@ echo -e "\033[34m==========================\033[0m"
         echo -e "         Flashing         "
 echo -e "\033[34m==========================\033[0m"
 
-sudo west -v flash --esp-device
+west -v flash --runner jlink
 

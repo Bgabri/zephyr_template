@@ -5,8 +5,8 @@ A zephyr application which exposes the parts of the wifi interface with an api t
 ## getting started
 ### Setup
 ```
-west init -m git@github.com:evabits/sample --mr main sample
-cd sample
+west init -m git@github.com:evabits/zephyr_template --mr main zephyr_template
+cd zephyr_template
 west update
 ```
 
