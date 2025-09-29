@@ -1,6 +1,5 @@
-# free wifi where ever you go?
-
-A zephyr application which exposes the parts of the wifi interface with an api through a serial uart connection.
+# Zephyr Template
+A minimal template to get quickly started with a zephyr project.
 
 ## getting started
 ### Setup
@@ -9,7 +8,7 @@ west init -m git@github.com:evabits/zephyr_template --mr main zephyr_template
 cd zephyr_template
 west update
 ```
-
+****
 ### building
 ```
 west build -b esp32s3_devkitm/esp32s3/procpu app
