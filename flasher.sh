@@ -5,8 +5,8 @@ app_dir=app
 
 board=rpi_pico
 
+build_args="-b ${board} ${app_dir}"
 # build_args="-b ${board} ${app_dir} -- -DOVERLAY_CONFIG=debug.conf;rtt.conf"
-build_args="-b ${board} ${app_dir} -- -DOVERLAY_CONFIG=debug.conf;rtt.conf"
 
 if [[ " $@ " =~ " -p " ]]; then
         west build --pristine ${build_args}

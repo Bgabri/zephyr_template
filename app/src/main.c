@@ -10,13 +10,13 @@ void updown() {
     
     gpio_pin_configure_dt(&g_11, GPIO_OUTPUT_ACTIVE);
     gpio_pin_configure_dt(&g_12, GPIO_OUTPUT_INACTIVE);
-    LOG_INF("Starting toggle loop on pins %d and %d", 11, 12);
+    LOG_INF("Starting toggle loop on pins %d and %d", g_11.pin, g_12.pin);
 
     while (1) {
         gpio_pin_toggle_dt(&g_11);
         gpio_pin_toggle_dt(&g_12);
 
-        k_msleep(50); /* 0.5s delay */
+        k_msleep(100);
     }
 }
 

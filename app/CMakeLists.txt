@@ -8,6 +8,8 @@ zephyr_library_include_directories(
     src
 )
 
-# zephyr_library_sources()
+zephyr_library_sources(
+    src/utils.c
+)
 
 target_sources(app PRIVATE src/main.c)
